@@ -1,0 +1,11 @@
+This mini banking application uses JDBC to connect and interact with a database for managing user accounts and transactions. JDBC enables executing SQL operations and handling transactions reliably.
+
+In JDBC, a transaction is treated as a single unit of work. By setting setAutoCommit(false), multiple SQL statements can be grouped and changes are only saved with commit(). If any statement fails, a rollback ensures data consistency.
+
+The application provides a menu-driven console interface allowing users to:
+
+Create an account
+Log in
+View balance
+Transfer money to another customer
+
